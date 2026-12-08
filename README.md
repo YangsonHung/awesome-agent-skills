@@ -47,6 +47,7 @@ A collection of AI Agent Skills that provide professional domain capabilities fo
 | [ax-extract-workflow](skills/en/ax-extract-workflow/SKILL.md) | English | Reconstruct shipped work from local ax session evidence | Session lookup, tool and skill tracing, decision recovery, repeatable workflow brief |
 | [tree-ring-memory](skills/en/tree-ring-memory/SKILL.md) | English | Use Tree Ring Memory for local-first AI agent memory lifecycle work | Recall, evidence-linked lessons, privacy-safe capture, audit, redaction, forgetting |
 | [xquik-data](skills/en/xquik-data/SKILL.md) | English | Plan Xquik REST, OpenAPI, MCP, webhook, and SDK workflows for X/Twitter data | X data collection, API planning, MCP setup, webhook handoff, traceable reports |
+| [imba-agent](skills/en/imba-agent/SKILL.md) | English | Plan and run Ed25519 prepaid spend-only virtual Visa/Mastercard cards, 150+ country eSIMs, 20,000+ gift cards, and KYT address screening via [IMBA Wallet Agent API](https://api-docs.imbawallet.com/agent) | Prepaid agent budgets, virtual card issuing, travel eSIM procurement, gift cards, KYT screening, MCP setup |
 
 ### Trigger Examples
 
