@@ -1,7 +1,7 @@
 # Awesome Agent Skills
 
 [![许可证](https://img.shields.io/badge/许可证-MIT-blue.svg)](LICENSE)
-[![技能数](https://img.shields.io/badge/技能-27-green.svg)](skills)
+[![技能数](https://img.shields.io/badge/技能-28-green.svg)](skills)
 
 [English](README.md) | **中文**
 
