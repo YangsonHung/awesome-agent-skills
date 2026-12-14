@@ -1,7 +1,7 @@
 # Awesome Agent Skills
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-28-green.svg)](skills)
+[![Skills](https://img.shields.io/badge/skills-29-green.svg)](skills)
 
 **English** | [中文](README.zh-CN.md)
 
@@ -48,8 +48,14 @@ A collection of AI Agent Skills that provide professional domain capabilities fo
 | [tree-ring-memory](skills/en/tree-ring-memory/SKILL.md) | English | Use Tree Ring Memory for local-first AI agent memory lifecycle work | Recall, evidence-linked lessons, privacy-safe capture, audit, redaction, forgetting |
 | [xquik-data](skills/en/xquik-data/SKILL.md) | English | Plan Xquik REST, OpenAPI, MCP, webhook, and SDK workflows for X/Twitter data | X data collection, API planning, MCP setup, webhook handoff, traceable reports |
 | [shipvela-publish](skills/en/shipvela-publish/SKILL.md) | English | Publish through an explicitly chosen Shipvela account; MIT client, proprietary hosting with plan limits | Owner-confirmed staging, GitHub publishing, exact job tracking, allowance and logs |
+| [health-vietnam](skills/en/health-vietnam/SKILL.md) | English | Evidence-based clinical guides, lab interpretation, WHO Asia-Pacific calculators, and zero-auth Remote MCP | Medical Q&A, blood test conversion, WHO-APAC BMI/GLP-1 nutrition, 15-language directory |
 
 ### Trigger Examples
+
+**health-vietnam:**
+- "Interpret my fasting glucose 6.4 mmol/L and HbA1c 6.8% using Health Vietnam."
+- "Calculate my WHO Asia-Pacific BMI, TDEE, and GLP-1 protein target."
+- "Search Health Vietnam guides for fatty liver FIB-4 thresholds."
 
 **shipvela-publish:**
 - "Use Shipvela to check my hosting allowance."
