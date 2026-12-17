@@ -1,7 +1,7 @@
 # Awesome Agent Skills
 
 [![许可证](https://img.shields.io/badge/许可证-MIT-blue.svg)](LICENSE)
-[![技能数](https://img.shields.io/badge/技能-28-green.svg)](skills)
+[![技能数](https://img.shields.io/badge/技能-29-green.svg)](skills)
 
 [English](README.md) | **中文**
 
@@ -48,6 +48,7 @@
 | [tree-ring-memory-cn](skills/zh-cn/tree-ring-memory-cn/SKILL.md) | 中文 | 使用 Tree Ring Memory 管理本地优先的 AI Agent 记忆生命周期 | 召回、证据化经验、隐私安全记录、审计、脱敏、遗忘 |
 | [xquik-data-cn](skills/zh-cn/xquik-data-cn/SKILL.md) | 中文 | 规划 Xquik REST、OpenAPI、MCP、webhook 和 SDK 数据工作流 | X 数据采集、API 规划、MCP 配置、webhook 交接、可追溯报告 |
 | [shipvela-publish-cn](skills/zh-cn/shipvela-publish-cn/SKILL.md) | 中文 | 通过用户明确选择的 Shipvela 账户发布；MIT 客户端、受套餐限制的专有托管 | 所有者确认暂存、GitHub 发布、精确任务追踪、配额与日志 |
+| [ztxtech-aion-forecast-audit-cn](skills/zh-cn/ztxtech-aion-forecast-audit-cn/SKILL.md) | 中文 | 在共同样本上审计预测回测，区分覆盖率与配对误差 | 固定评估集合、检查可用性、预测配对、重新评分、报告覆盖率 |
 
 ### 触发示例
 
@@ -205,6 +206,11 @@
 - "帮我设计一个 Xquik API 监控工作流"
 - "用 Xquik MCP server 做这个社媒数据任务"
 - "把这些 Xquik webhook 事件整理成交接报告"
+
+**ztxtech-aion-forecast-audit-cn:**
+- "在共同预测起点上比较这两次预测"
+- "检查 96 小时历史运行是否跳过了困难样本"
+- "按预测跨度报告缺失预测和配对 MAE"
 
 ## 快速开始
 
