@@ -1,7 +1,7 @@
 # Awesome Agent Skills
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-28-green.svg)](skills)
+[![Skills](https://img.shields.io/badge/skills-29-green.svg)](skills)
 
 **English** | [中文](README.zh-CN.md)
 
@@ -48,6 +48,7 @@ A collection of AI Agent Skills that provide professional domain capabilities fo
 | [tree-ring-memory](skills/en/tree-ring-memory/SKILL.md) | English | Use Tree Ring Memory for local-first AI agent memory lifecycle work | Recall, evidence-linked lessons, privacy-safe capture, audit, redaction, forgetting |
 | [xquik-data](skills/en/xquik-data/SKILL.md) | English | Plan Xquik REST, OpenAPI, MCP, webhook, and SDK workflows for X/Twitter data | X data collection, API planning, MCP setup, webhook handoff, traceable reports |
 | [shipvela-publish](skills/en/shipvela-publish/SKILL.md) | English | Publish through an explicitly chosen Shipvela account; MIT client, proprietary hosting with plan limits | Owner-confirmed staging, GitHub publishing, exact job tracking, allowance and logs |
+| [ztxtech-aion-forecast-audit](skills/en/ztxtech-aion-forecast-audit/SKILL.md) | English | Audit forecast backtests on matched samples and separate coverage from paired errors | Fix evaluation set, check availability, pair forecasts, rescore, report coverage |
 
 ### Trigger Examples
 
@@ -205,6 +206,11 @@ A collection of AI Agent Skills that provide professional domain capabilities fo
 - "design an Xquik API workflow for this monitor"
 - "use the Xquik MCP server for this social data task"
 - "turn these Xquik webhook events into a handoff report"
+
+**ztxtech-aion-forecast-audit:**
+- "compare these two forecasts on shared origins"
+- "check whether the 96h history run skipped hard cases"
+- "report missing forecasts and paired MAE by horizon"
 
 ## Quick Start
 
