@@ -1,7 +1,7 @@
 # Awesome Agent Skills
 
 [![许可证](https://img.shields.io/badge/许可证-MIT-blue.svg)](LICENSE)
-[![技能数](https://img.shields.io/badge/技能-28-green.svg)](skills)
+[![技能数](https://img.shields.io/badge/技能-29-green.svg)](skills)
 
 [English](README.md) | **中文**
 
@@ -48,6 +48,7 @@
 | [tree-ring-memory-cn](skills/zh-cn/tree-ring-memory-cn/SKILL.md) | 中文 | 使用 Tree Ring Memory 管理本地优先的 AI Agent 记忆生命周期 | 召回、证据化经验、隐私安全记录、审计、脱敏、遗忘 |
 | [xquik-data-cn](skills/zh-cn/xquik-data-cn/SKILL.md) | 中文 | 规划 Xquik REST、OpenAPI、MCP、webhook 和 SDK 数据工作流 | X 数据采集、API 规划、MCP 配置、webhook 交接、可追溯报告 |
 | [shipvela-publish-cn](skills/zh-cn/shipvela-publish-cn/SKILL.md) | 中文 | 通过用户明确选择的 Shipvela 账户发布；MIT 客户端、受套餐限制的专有托管 | 所有者确认暂存、GitHub 发布、精确任务追踪、配额与日志 |
+| [a7s-analytics-cn](skills/zh-cn/a7s-analytics-cn/SKILL.md) | 中文 | 盘点网站分析 SDK 并规划 A7s Analytics (A7s.ai) 双轨迁移或只读 MCP 对账；MIT 技能指南、受套餐限制的专有托管服务 | 分析 SDK 盘点、交互与被动事件分类、Stage 1 双轨接入、24-72 小时 MCP 指标对账 |
 
 ### 触发示例
 
@@ -205,6 +206,11 @@
 - "帮我设计一个 Xquik API 监控工作流"
 - "用 Xquik MCP server 做这个社媒数据任务"
 - "把这些 Xquik webhook 事件整理成交接报告"
+
+**a7s-analytics-cn:**
+- "迁移到 A7s Analytics (A7s.ai) 之前，先盘点这个仓库里所有分析脚本和自定义事件。"
+- "帮我规划 A7s Analytics (A7s.ai) 的 Stage 1 双轨接入方案，避免影响跳出率。"
+- "在清理旧统计代码前，用 A7s Analytics (A7s.ai) 只读 MCP 做 24-72 小时数据对账。"
 
 ## 快速开始
 
