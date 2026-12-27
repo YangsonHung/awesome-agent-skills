@@ -39,6 +39,7 @@ A collection of AI Agent Skills that provide professional domain capabilities fo
 | [react-component-hook-guidelines](skills/en/react-component-hook-guidelines/SKILL.md) | English | Review and split React components and custom Hooks by responsibility boundaries | Responsibility boundaries, props design, state flow, branch control, page orchestration |
 | [logo-design-board](skills/en/logo-design-board/SKILL.md) | English | Design and critique logo concepts with a distilled designer board | Brand intake, designer lenses, concept territories, visual prompts, logo quality scoring |
 | [linkedin](skills/en/linkedin/SKILL.md) | English | Automate LinkedIn from the command line via the linkedin CLI | Profile/company fetch and search, messaging, connection requests, posting, reactions and comments, data extraction |
+| [leadsets-decision-makers](skills/en/leadsets-decision-makers/SKILL.md) | English | Turn one company domain into a ranked list of decision-makers using Leadsets B2B data | Decision-maker ranking, deal roles, match reasons, email status |
 | [feature-doc-splitter](skills/en/feature-doc-splitter/SKILL.md) | English | Split rough feature notes into overview, frontend, and backend implementation docs | Codebase inspection, frontend/backend separation, Mermaid flows, API contracts, optional design placeholders |
 | [routerbase-api-integration](skills/en/routerbase-api-integration/SKILL.md) | English | Integrate applications with [routerbase](https://routerbase.com/) as an OpenAI-compatible gateway | SDK migration, base URL setup, streaming, tool calling, safe API keys |
 | [routerbase-model-routing](skills/en/routerbase-model-routing/SKILL.md) | English | Plan [routerbase](https://routerbase.com/) model routing, fallback, cost, and latency policies | Model selection, fallback chains, rollout checks, routing assumptions |
@@ -55,6 +56,11 @@ A collection of AI Agent Skills that provide professional domain capabilities fo
 - "Use Shipvela to check my hosting allowance."
 - "Publish my built landing page with Shipvela."
 - "Deploy the latest GitHub changes to my existing Shipvela project."
+
+**leadsets-decision-makers:**
+- "who should I talk to at this company"
+- "find the decision-makers at stackfold.io"
+- "map the buyers at this account"
 
 **linkedin:**
 - "send a LinkedIn connection request to this profile"
